@@ -7,7 +7,7 @@ describe('digital library', () => {
   it('has the required number of titles per section', () => {
     const count = (s: string) => LIBRARY.filter((l) => l.section === s).length
     expect(count('A')).toBe(6)
-    expect(count('B')).toBe(7)
+    expect(count('B')).toBe(12)
     expect(count('C')).toBe(10)
     expect(count('D')).toBeGreaterThanOrEqual(7)
     expect(count('E')).toBe(7)

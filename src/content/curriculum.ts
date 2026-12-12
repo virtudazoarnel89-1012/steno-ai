@@ -6,6 +6,7 @@ import { assembleExam, generateBank, passageQuestions } from '../lib/questionGen
 import { geSubjects } from './subjects/ge'
 import { oaSubjects1 } from './subjects/oa1'
 import { oaSubjects2 } from './subjects/oa2'
+import { oaSubjects3 } from './subjects/oa3'
 import { stenoSubjects } from './subjects/steno'
 import { lessonById } from './steno/lessons'
 import { subject } from './helpers'
@@ -21,7 +22,7 @@ const review = subject('oa-review', 'OA 498', 'Comprehensive Review (Office Admi
   references: ['All references from previous subjects.'],
 })
 
-export const PROVISIONAL_SUBJECTS: Subject[] = [...geSubjects, ...oaSubjects1, ...oaSubjects2, ...stenoSubjects, review]
+export const PROVISIONAL_SUBJECTS: Subject[] = [...geSubjects, ...oaSubjects1, ...oaSubjects2, ...oaSubjects3, ...stenoSubjects, review]
 
 export const CATEGORY_LABEL: Record<Subject['category'], string> = {
   ge: 'General Education',
