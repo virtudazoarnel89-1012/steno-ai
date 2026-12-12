@@ -290,7 +290,7 @@ export class SupabaseRepo implements Repo {
     if (error) throw new Error(error.message)
   }
   async signUp(email: string, password: string, fullName: string) {
-    const { data, error } = await this.supabase.auth.signUp({ email, password, options: { data: { full_name: fullName }, emailRedirectTo: window.location.origin } })
+    const { data, error } = await this.supabase.auth.signUp({ email, password, options: { data: { full_name: fullName }, emailRedirectTo: window.location.origin + import.meta.env.BASE_URL } })
     if (error) throw new Error(error.message)
     return { needsConfirmation: !data.session }
   }
@@ -298,7 +298,7 @@ export class SupabaseRepo implements Repo {
     await this.supabase.auth.signOut()
   }
   async resetPassword(email: string) {
-    const { error } = await this.supabase.auth.resetPasswordForEmail(email, { redirectTo: `${window.location.origin}/settings` })
+    const { error } = await this.supabase.auth.resetPasswordForEmail(email, { redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}settings` })
     if (error) throw new Error(error.message)
   }
   onAuthChange(cb: () => void) {

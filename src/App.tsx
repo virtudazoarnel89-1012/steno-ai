@@ -46,7 +46,7 @@ function Gate() {
 export default function App() {
   return (
     <StoreProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <Gate />
       </BrowserRouter>
     </StoreProvider>

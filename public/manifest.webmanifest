@@ -2,9 +2,9 @@
   "name": "STENO AI – Personal College Study Companion",
   "short_name": "STENO AI",
   "description": "Learn Smarter. Write Faster. Achieve More.",
-  "start_url": "/",
+  "start_url": ".",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#1e5bd6",
-  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }
